@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ET Ducky Gateway</title>
+  <link rel="stylesheet" href="/local-ui/styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo" aria-hidden="true"></span>
+        <div>
+          <div class="title">ET Ducky</div>
+          <div class="subtitle">Out-of-band gateway</div>
+        </div>
+      </div>
+      <div class="pill" id="cloudPill">Cloud: …</div>
+    </header>
+
+    <main class="content">
+      <section class="card">
+        <h2>Status</h2>
+        <dl class="stats" id="stats">
+          <dt>Cloud</dt><dd id="cloud">—</dd>
+          <dt>Last discovery</dt><dd id="discovery">—</dd>
+          <dt>Devices</dt><dd id="devices">—</dd>
+        </dl>
+      </section>
+      <section class="card muted">
+        <h2>LAN-direct OOB</h2>
+        <p class="hint">Commands run from this gateway to your BMCs on the local network. Open the ET Ducky dashboard for full management.</p>
+      </section>
+    </main>
+    <footer class="footer">Local UI · <span id="ts"></span></footer>
+  </div>
+  <script src="/local-ui/app.js"></script>
+</body>
+</html>
